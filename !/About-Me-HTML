@@ -1,0 +1,16 @@
+
+
+
+
+
+
+<h1> "Welcome to my website"
+    <p>"I wrote this in HTML"
+    </p>
+    <a>https://code-you.org/</a>
+     <ul>
+        <li>I'm the oldest of 5 children</li>
+        <li>I can speak Spanish</li>
+        <li>I have never left the country</li>
+    </ul>
+    <img src="https://code-you.org/wp-content/uploads/2023/07/codeyou-logo-wink.gif">
